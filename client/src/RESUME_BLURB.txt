@@ -1,0 +1,1 @@
+CareBridge — Full‑Stack Caregiver Booking Platform. React, Node.js, Express, MongoDB. Built by Viji.

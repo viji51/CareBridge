@@ -1,0 +1,8 @@
+
+CareBridge - project unpack summary
+----------------------------------
+Total files: 30
+Top-level: ['README.md']
+Sample files: see file list in project root
+
+I will now open important frontend files (package.json, src) for edits and add a professional logo, improved UI, meta tags, README, and a polished final zip. If anything I change conflicts with project structure I'll try to keep behavior intact.
